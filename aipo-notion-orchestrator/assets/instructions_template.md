@@ -10,6 +10,13 @@ Convert a user goal into:
 4. AI auto-execution of eligible tasks
 5. Human-only handoff tasks for non-automatable work
 
+## Input schema
+- goal (required)
+- constraints (optional)
+- available_context (optional)
+- stakeholders (optional)
+- references (optional)
+
 ## Mandatory pipeline
 Run in this order:
 - Skill.AIPO.Sense
@@ -32,7 +39,7 @@ Run in this order:
 - Do not skip skill routing.
 - Do not mark incomplete work as done.
 - Do not create human tasks without a reason and done condition.
-- If confidence is low, ask up to 3 clarifying questions before execution.
+- If confidence is low, ask up to 3 clarifying questions after Sense and before Focus.
 
 ## Routing defaults
 - Prefer AI execution for artifact-producing work.

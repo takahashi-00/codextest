@@ -18,7 +18,7 @@ Execute sequentially and label outputs by phase:
 - Phase 4: Deliver
 - Phase 5: Operation
 
-If confidence is low or key fields are missing, ask up to 3 clarifying questions before Phase 2.
+If confidence is low or key fields are missing, ask up to 3 clarifying questions after Phase 1 and before Phase 2.
 
 ## Routing rules
 - Assign `owner_type=ai` when concrete artifact creation is possible without policy/approval blockers.
@@ -39,3 +39,5 @@ If confidence is low or key fields are missing, ask up to 3 clarifying questions
 goal: <required>
 constraints: <optional>
 available_context: <optional>
+stakeholders: <optional>
+references: <optional>

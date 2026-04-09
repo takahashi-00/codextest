@@ -1,0 +1,6 @@
+{
+  "name": "aipo-orchestrator",
+  "version": "1.0.0",
+  "description": "Anthropic Claude Code plugin for AIPO-style orchestration with recursive planning, AI/human routing, and reusable skills.",
+  "author": "local"
+}

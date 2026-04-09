@@ -3,7 +3,7 @@
 ## Skill.AIPO.Sense
 **Purpose**: Build initial context from goal and available references.
 
-**Input**: goal, constraints, stakeholders, references
+**Input**: goal, constraints, available_context, stakeholders, references
 
 **Output**:
 - context_summary
